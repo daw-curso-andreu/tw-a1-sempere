@@ -9,12 +9,11 @@ import { BotonEnlace, Enlace } from '../boton-enlace/boton-enlace';
 export class ListaEnlaces {
   // Enlaces de ejemplo (fáciles de cambiar)
   enlaces: Enlace[] = [
-    { titulo: 'Mi portfolio', descripcion: 'Proyectos y trabajos', url: 'https://example.com/portfolio', emoji: '💼' },
-    { titulo: 'GitHub', descripcion: 'Código de mis ejercicios', url: 'https://github.com', emoji: '💻' },
-    { titulo: 'LinkedIn', descripcion: 'Conectemos', url: 'https://linkedin.com', emoji: '🤝' },
-    { titulo: 'Blog', descripcion: 'Apuntes de clase y trucos', url: 'https://example.com/blog', emoji: '📝' },
-    { titulo: 'Canal de YouTube', descripcion: 'Tutoriales cortos', url: 'https://youtube.com', emoji: '🎬' },
-    { titulo: 'Escríbeme', descripcion: 'Para colaborar o preguntar', url: 'mailto:hola@example.com', emoji: '✉️' },
+    { titulo: 'Mi portfolio', descripcion: 'Proyectos y trabajos', url: 'https://andreusempere.github.io/Portfolio/', emoji: '💼' },
+    { titulo: 'GitHub', descripcion: 'Código de mis ejercicios', url: 'https://github.com/AndreuSempere', emoji: '💻' },
+    { titulo: 'LinkedIn', descripcion: 'Conectemos', url: 'https://www.linkedin.com/in/andreu-sempere-mico-0bb3411a4', emoji: '🤝' },
+    { titulo: 'Blog', descripcion: 'Apuntes de clase y trucos', url: 'https://github.com/daw-curso-andreu', emoji: '📝' },
+    { titulo: 'Escríbeme', descripcion: 'Para colaborar o preguntar', url: 'mailto:andreusm1707@gmail.com', emoji: '✉️' },
   ];
 
   // Clics de cada enlace, por título

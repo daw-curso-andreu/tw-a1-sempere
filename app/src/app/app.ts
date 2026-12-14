@@ -17,7 +17,7 @@ export class App {
     titulo: 'Aurora Fest',
     descripcion: 'Web promocional de un festival de música con cuenta atrás, cartel, programación y entradas.',
     etiquetas: ['Vue', 'Tailwind', 'Vite'],
-    url: 'https://example.com/aurora-fest',
+    url: 'https://github.com/daw-curso-andreu/tw-v1-sempere',
     emoji: '🎶',
   };
 
