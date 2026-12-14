@@ -1,1 +1,40 @@
-<!-- TODO: tarjeta del último proyecto -->
+<section aria-labelledby="titulo-destacado">
+  <h2 class="mb-3 text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400">
+    Último proyecto
+  </h2>
+  <article
+    class="overflow-hidden rounded-2xl bg-white shadow-md ring-1 ring-slate-200 transition duration-300 hover:shadow-xl dark:bg-slate-800 dark:ring-slate-700"
+  >
+    <div
+      class="flex h-32 items-center justify-center bg-linear-to-br from-violet-500 via-fuchsia-500 to-pink-500 text-6xl"
+      aria-hidden="true"
+    >
+      {{ proyecto().emoji }}
+    </div>
+    <div class="p-5">
+      <h3 id="titulo-destacado" class="text-xl font-extrabold text-slate-900 dark:text-white">
+        {{ proyecto().titulo }}
+      </h3>
+      <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">{{ proyecto().descripcion }}</p>
+
+      <ul class="mt-4 flex flex-wrap gap-2">
+        @for (etiqueta of proyecto().etiquetas; track etiqueta) {
+          <li
+            class="rounded-full bg-violet-100 px-3 py-1 text-xs font-semibold text-violet-700 dark:bg-violet-500/20 dark:text-violet-300"
+          >
+            {{ etiqueta }}
+          </li>
+        }
+      </ul>
+
+      <a
+        [href]="proyecto().url"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-5 block rounded-full bg-violet-600 px-6 py-3 text-center font-bold text-white transition duration-300 hover:bg-violet-500 focus:outline-none focus-visible:ring-4 focus-visible:ring-violet-400"
+      >
+        Ver proyecto
+      </a>
+    </div>
+  </article>
+</section>
