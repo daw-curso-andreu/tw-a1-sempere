@@ -1,5 +1,19 @@
-<main class="mx-auto flex min-h-screen max-w-md flex-col gap-8 px-4 py-10">
-  <app-perfil />
-  <app-lista-enlaces />
-  <app-destacado [proyecto]="proyecto" />
-</main>
+<div class="min-h-screen bg-slate-100 transition-colors duration-300 dark:bg-slate-900">
+  <main class="mx-auto flex max-w-md flex-col gap-8 px-4 py-10">
+    <div class="flex justify-end">
+      <button
+        type="button"
+        (click)="cambiarTema()"
+        [attr.aria-pressed]="oscuro()"
+        [attr.aria-label]="oscuro() ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'"
+        class="flex size-11 items-center justify-center rounded-full bg-white text-xl shadow ring-1 ring-slate-200 transition duration-300 hover:scale-110 focus:outline-none focus-visible:ring-4 focus-visible:ring-violet-400 dark:bg-slate-800 dark:ring-slate-700"
+      >
+        <span aria-hidden="true">{{ oscuro() ? '☀️' : '🌙' }}</span>
+      </button>
+    </div>
+
+    <app-perfil />
+    <app-lista-enlaces />
+    <app-destacado [proyecto]="proyecto" />
+  </main>
+</div>

@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+/* El modo oscuro depende de la clase "dark" en <html>, que controla Angular */
+@custom-variant dark (&:where(.dark, .dark *));
