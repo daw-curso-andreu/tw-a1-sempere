@@ -2,7 +2,11 @@
   <ul class="flex flex-col gap-3">
     @for (enlace of enlaces; track enlace.titulo) {
       <li>
-        <app-boton-enlace [enlace]="enlace" />
+        <app-boton-enlace
+          [enlace]="enlace"
+          [clics]="clics()[enlace.titulo] ?? 0"
+          (pulsado)="contar(enlace.titulo)"
+        />
       </li>
     }
   </ul>

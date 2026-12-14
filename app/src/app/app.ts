@@ -9,8 +9,8 @@ import { Destacado, Proyecto } from './components/destacado/destacado';
   templateUrl: './app.html',
 })
 export class App {
-  // Tema: true = oscuro
-  oscuro = signal(false);
+  // Tema: true = oscuro. Se lee de localStorage al arrancar
+  oscuro = signal(localStorage.getItem('tema') === 'oscuro');
 
   // Último proyecto de ejemplo (fácil de cambiar)
   proyecto: Proyecto = {
@@ -23,8 +23,11 @@ export class App {
 
   constructor() {
     // Cada vez que cambia el signal, se añade o quita la clase "dark" de <html>
+    // y se guarda la preferencia en localStorage
     effect(() => {
-      document.documentElement.classList.toggle('dark', this.oscuro());
+      const oscuro = this.oscuro();
+      document.documentElement.classList.toggle('dark', oscuro);
+      localStorage.setItem('tema', oscuro ? 'oscuro' : 'claro');
     });
   }
 

@@ -1,4 +1,4 @@
-import { Component, input } from '@angular/core';
+import { Component, input, output } from '@angular/core';
 
 export interface Enlace {
   titulo: string;
@@ -15,4 +15,8 @@ export interface Enlace {
 export class BotonEnlace {
   // Dato que recibe del padre (ListaEnlaces)
   enlace = input.required<Enlace>();
+  clics = input(0);
+
+  // Avisa al padre cuando se pulsa el botón
+  pulsado = output<void>();
 }

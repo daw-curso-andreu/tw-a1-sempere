@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { BotonEnlace, Enlace } from '../boton-enlace/boton-enlace';
 
 @Component({
@@ -16,4 +16,11 @@ export class ListaEnlaces {
     { titulo: 'Canal de YouTube', descripcion: 'Tutoriales cortos', url: 'https://youtube.com', emoji: '🎬' },
     { titulo: 'Escríbeme', descripcion: 'Para colaborar o preguntar', url: 'mailto:hola@example.com', emoji: '✉️' },
   ];
+
+  // Clics de cada enlace, por título
+  clics = signal<Record<string, number>>({});
+
+  contar(titulo: string) {
+    this.clics.update((c) => ({ ...c, [titulo]: (c[titulo] ?? 0) + 1 }));
+  }
 }
