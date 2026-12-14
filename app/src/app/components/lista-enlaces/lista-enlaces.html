@@ -1,1 +1,9 @@
-<!-- TODO: @for sobre el array de enlaces, un app-boton-enlace por elemento -->
+<nav aria-label="Mis enlaces">
+  <ul class="flex flex-col gap-3">
+    @for (enlace of enlaces; track enlace.titulo) {
+      <li>
+        <app-boton-enlace [enlace]="enlace" />
+      </li>
+    }
+  </ul>
+</nav>
